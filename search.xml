@@ -4,6 +4,37 @@
   
     
     <entry>
+      <title>题匣v1.0.0</title>
+      <link href="/2027/01/02/%E9%A2%98%E5%8C%A3v1.0.0/"/>
+      <url>/2027/01/02/%E9%A2%98%E5%8C%A3v1.0.0/</url>
+      
+        <content type="html"><![CDATA[<h1 id="题匣v1-0-0"><a href="#题匣v1-0-0" class="headerlink" title="题匣v1.0.0"></a>题匣v1.0.0</h1><h2 id="安卓系统如何使用"><a href="#安卓系统如何使用" class="headerlink" title="安卓系统如何使用"></a>安卓系统如何使用</h2><p>下载 tixia-v1.0.0-android-debug.apk，传到手机点开安装（注意要断网安装！否则会被系统扫）</p><h2 id="Windows-系统如何使用"><a href="#Windows-系统如何使用" class="headerlink" title="Windows 系统如何使用"></a>Windows 系统如何使用</h2><p>下载 tixia-v1.0.0-web.zip，解压或双击 index.html，再用 Edge 或 Chrome 打开即可使用。</p><h2 id="使用教程"><a href="#使用教程" class="headerlink" title="使用教程"></a>使用教程</h2><h3 id="第一次打开"><a href="#第一次打开" class="headerlink" title="第一次打开"></a>第一次打开</h3><p>应用里目前是没有题目的，软件初衷就是给大家提供一个刷题壳子，大家可以把自己手中有的题库上传至程序，程序会自动生成选项供我们进行学习。</p><h3 id="1-点击体验示例题库（25题）：先熟悉操作流程"><a href="#1-点击体验示例题库（25题）：先熟悉操作流程" class="headerlink" title="1. 点击体验示例题库（25题）：先熟悉操作流程"></a>1. 点击体验示例题库（25题）：先熟悉操作流程</h3><h3 id="2-点新建题库：导入自己手中有的题库，程序会自动生成选项"><a href="#2-点新建题库：导入自己手中有的题库，程序会自动生成选项" class="headerlink" title="2. 点新建题库：导入自己手中有的题库，程序会自动生成选项"></a>2. 点新建题库：导入自己手中有的题库，程序会自动生成选项</h3><h2 id="如何导入我们的题库"><a href="#如何导入我们的题库" class="headerlink" title="如何导入我们的题库"></a>如何导入我们的题库</h2><h3 id="方式-A：直接粘贴文本"><a href="#方式-A：直接粘贴文本" class="headerlink" title="方式 A：直接粘贴文本"></a>方式 A：直接粘贴文本</h3><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"># 名称：计算机基础</span><br><span class="line">1. 计算机中通常所说的「CPU」指的是（　）。</span><br><span class="line">A. 内存</span><br><span class="line">B. 中央处理器</span><br><span class="line">C. 硬盘</span><br><span class="line">D. 显示器</span><br><span class="line">【答案】B</span><br><span class="line">【解析】CPU 是中央处理器。</span><br><span class="line"></span><br><span class="line">2. 1 字节等于 8 位。（　）</span><br><span class="line">【答案】正确</span><br></pre></td></tr></table></figure><p>规则：题干写成“数字. 题干”；选项写成“A. …”；【答案】用来表示答案：单选填一个字母，多选填多个字母如 ABC，判断填「正确」或「错误」；【解析】可以不写；判断题不写选项。</p><h3 id="方式-B：用-Excel-做题库"><a href="#方式-B：用-Excel-做题库" class="headerlink" title="方式 B：用 Excel 做题库"></a>方式 B：用 Excel 做题库</h3><p>新建一张表格，第一行表头写：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">id,type,stem,optionA,optionB,optionC,optionD,optionE,optionF,answer,explanation</span><br></pre></td></tr></table></figure><p>type 只能填 single（单选）、multiple（多选）或 judge（判断）；</p><p>选项从 A 列开始依次连续填写，最多填到 F 列；判断题的选项列全部留空；</p><p>答案填字母，或填“正确&#x2F;错误”；解析可以留空。</p><p>保存为 CSV 文件（选“CSV UTF-8”），再在应用里点“新建题库 → 选择文件”，填个题库名后点“校验并预览”。</p><p>预览通过后点“确认导入”，应用会自动进入这套题库的主页。如果格式有问题，它会逐条提示，例如“第 3 题：单选题答案只能有一个字母”；改好后重新导入即可。</p><h3 id="3-每天怎么刷"><a href="#3-每天怎么刷" class="headerlink" title="3. 每天怎么刷"></a>3. 每天怎么刷</h3><p>打开应用 -&gt; 在“选择题库”页面点要练的那套题库；</p><p>点“继续练习”，或者选择一种模式：顺序练习、随机练习、只刷错题、只刷未学会或按题型练习；</p><p>单选题和判断题点选项后立刻判定；多选题要选完后点“提交答案”；</p><p>判定完成后，页面会用绿色显示正确项，用红色显示你的错误选择；如果多选题漏选，漏选的正确项会被标为“漏选”；下方会显示解析；</p><p>点一个自评（三选一）后会自动进入下一题：</p><p>明白：已经掌握，下次复习间隔顺延（依次为 1、3、7、15、30、60 天）</p><p>不确定：进入巩固池，次日再练</p><p>不会：进入错题本里的“未学会”，很快会再出现</p><p>做完一轮后会进入结束页，你可以在这里选择“重做本轮错题”、“再来一轮”或“返回首页”。</p><h3 id="4-查看薄弱点和复习"><a href="#4-查看薄弱点和复习" class="headerlink" title="4. 查看薄弱点和复习"></a>4. 查看薄弱点和复习</h3><p>题库主页会显示 今日待复习 N 题，点进去就能集中复习到期的题；</p><p>在底部或侧栏打开 错题本，可以按“未学会”、“不确定·巩固”、“全部错题”查看；点开错题能看到解析，也可以一键重做；</p><p>统计 页面会显示累计做题数、正确率、连续打卡天数、各题型正确率和最近 7 天的做题情况。</p><h3 id="5-备份（换手机或换电脑时用）"><a href="#5-备份（换手机或换电脑时用）" class="headerlink" title="5. 备份（换手机或换电脑时用）"></a>5. 备份（换手机或换电脑时用）</h3><p>操作路径是 设置 → 导出备份，会得到一个 .json 文件；把它传到新设备后，在新设备上点 设置 → 导入备份 就能恢复。</p><p>不需要注册或登录，也不联网，但备份不会自动同步；怕丢的话建议偶尔导出一次。</p><p>注意：手机和电脑的备份格式各自独立、不能互导；导入会覆盖当前数据。</p><h3 id="小提示"><a href="#小提示" class="headerlink" title="小提示"></a>小提示</h3><p>多选做到一半退出也没关系，重新进入时之前勾选的选项还在；判定后如果没有自评就退出，这道题不会计入记录；</p><p>想打乱记忆，可以到 设置 → 选项乱序 里打开；选项会按内容重新排序，答案也会随之对应调整；</p><p>如果修改题库后想更新它，保留原来的题目 id 再导入一次即可：没变的题会保留原有进度，新增的题从零开始。</p><p>更完整的说明（三种格式细节、更新合并规则、常见问题、开发者构建命令）见 GitHub 上的 docs&#x2F;USAGE.md。</p><p>现已上传至个人 github，欢迎大家下载使用！</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 软件 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 题匣 </tag>
+            
+            <tag> 刷题 </tag>
+            
+            <tag> 安卓 </tag>
+            
+            <tag> Windows </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>具身智能机器人装调与应用赛项</title>
       <link href="/2026/12/29/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A3%85%E8%B0%83%E4%B8%8E%E5%BA%94%E7%94%A8%E8%B5%9B%E9%A1%B9/"/>
       <url>/2026/12/29/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A3%85%E8%B0%83%E4%B8%8E%E5%BA%94%E7%94%A8%E8%B5%9B%E9%A1%B9/</url>
